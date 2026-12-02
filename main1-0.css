@@ -1,0 +1,437 @@
+/* === Theme variables === */
+:root {
+  --bg: #000;
+  --main: #2a2a2a;
+  --brighter: #1f1f1f;
+  --text: #ffffff;
+
+  --hums: #ffed2a;
+  --maths: #00afff;
+  --english: #ff002b;
+  --science: #71d03b;
+  --french: #3c3e89;
+  --appliedcomputing: #b7ff00;
+  --wellbeing: #000000;
+  --sport: #89e7cd;
+}
+
+/* === Base === */
+body {
+  background-color: var(--bg) !important;
+    
+  border-radius: 10px;
+}
+
+* {
+  color: var(--text);
+}
+
+a {
+  color: #bfe9ff !important;
+}
+
+h1,
+h2.subheader {
+  color: var(--text) !important;
+}
+
+span {
+  color: var(--text) !important;
+}
+
+p.meta {
+  color: var(--text) !important;
+}
+
+label {
+  background-color: var(--main) !important;
+}
+
+input {
+  background-color: var(--main);
+  color: var(--text);
+}
+
+img {
+  border-radius: 15px !important;
+  object-fit: cover !important;
+}
+
+/* === Navigation === */
+ul.top-menu {
+  background-color: var(--main);
+  border-radius: 15px;
+}
+
+a.left-off-canvas-toggle.menu-icon {
+  background-color: var(--main);
+  border-radius: 15px;
+}
+
+a.logo {
+  background-color: var(--main);
+  border-radius: 15px;
+  width: 32px;
+  height: auto;
+  margin-left: auto;
+  margin-right: 0;
+}
+
+a.right-off-canvas-toggle {
+  background-color: var(--bg) !important;
+}
+
+ul.off-canvas-list {
+  background-color: var(--main)!important;
+}
+
+aside.right-off-canvas-menu.island.no-pad.hide-for-print.socket {
+  background-color: var(--main) !important;
+}
+
+/* === Cards, panels and lists === */
+div.card-content.classes.actions-small-1 {
+  background-color: var(--main) !important;
+}
+article.content{
+    background-color:var(--main);
+}
+div.v-card.small-12 {
+  border-radius: 15px !important;
+}
+
+div.small-12.island.column-full {
+  border-radius: 15px !important;
+}
+.small-12.columns{
+    background-color:var(--main);
+    border-radius:15px;
+}
+time.meta{
+    color:var(--text);
+}
+.container{
+    background-color:var(--bg);
+}
+
+
+div.small-12.island {
+  background-color: var(--main);
+  border-radius: 15px;
+  border-color: var(--bg);
+}
+
+section {
+  background-color: #111111;
+}
+
+section.right-small {
+  background-color: var(--main);
+  border-radius: 15px;
+}
+section.detail.content{
+    background-color:var(--main)!important;
+}
+section.detail.content,
+section.banner.content {
+  background-color: var(--main);
+}
+
+div.small-12.card.wrap-down {
+  background-color: var(--main) !important;
+  border-color: var(--brighter);
+}
+
+ul.information-list {
+  background-color: var(--main) !important;
+  border-color: var(--brighter);
+}
+
+dl.tabs {
+  background-color: var(--main) !important;
+  border-color: var(--brighter);
+  border-radius: 10px;
+}
+li.content.pwa-side-panel{
+    backgroud-color:var(--main)!important;
+}
+.fc-view-harness.fc-view-harness-active{
+    background-color:var(--main);
+}
+li.actions-small-1.status-read{
+    backgroud-color:var(--main)!important;
+}
+ul.off-canvas-list{
+    backgroud-color:var(--main)!important;
+}
+
+
+ul.action-list {
+  background-color: var(--main) !important;
+}
+
+.list-item {
+  background-color: var(--main);
+}
+
+div.empty-state {
+  background-color: var(--main) !important;
+  border-radius: 15px;
+  margin-left: auto;
+}
+
+.componant-action {
+  background-color: var(--main) !important;
+}
+
+/* === Tables === */
+thead {
+  background-color: var(--main) !important;
+  border-color: var(--main);
+  color:var(--text)!important;
+}
+table.ck-table-resized.sb-ck-table{
+    background-color:var(--main)!important;
+}
+colgroup{
+    background-color:var(--main)!important;
+}
+th {
+  background-color: var(--brighter) !important;
+  color:var(--text)!important;
+}
+
+li.action-small-2{
+    background-color:var(--main)!important;
+}
+article{
+    background-color:var(--main)!important;
+}
+
+
+table.timetable {
+  background-color: var(--main) !important;
+  border-color: var(--main);
+}
+
+/* === Messages === */
+li.actions-small-1.status-unread,
+li.actions-small-1.unread {
+  background-color: var(--main) !important;
+}
+
+a.mark-all-read.button.sbx-button--has-icon.u-width-100 {
+  background-color: var(--main) !important;
+}
+
+/* === Buttons and icons === */
+a.button {
+  background-color: var(--main) !important;
+}
+
+button.sbx-search-input__button.sbx-icon-only-button {
+  background-color: var(--main);
+}
+
+svg.sbx-button__icon {
+  fill: var(--text) !important;
+  stroke: var(--text) !important;
+}
+
+.sbx-icon,
+.sbx-icon:hover {
+  background-color: #1a1a1a00;
+}
+
+/* === Calendar === */
+div.fc.fc-media-screen.fc-direction-ltr.fc-theme-standard.fc-liquid-hack {
+  background-color: var(--main) !important;
+}
+
+tr.fc-list-day.fc-day.fc-day-tue.fc-day-today {
+  background-color: var(--main) !important;
+}
+
+td.fc-list-event-title,
+td.fc-list-event-title:hover {
+  background-color: var(--main);
+}
+
+/* === Homepage links === */
+a[href*="/homepage/code"] {
+  color: var(--bg) !important;
+}
+
+/* === Profile and logo images === */
+img[src*="portrait.php?id=2022&size=square192"] {
+  width: 0 !important;
+  height: 0 !important;
+  padding-left: 64px !important;
+  padding-top: 64px !important;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-psTmMNBYP1XeFantRg1JE3jZIS5UDJLkv5NtliJ5dA&s=10") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-sizing: border-box !important;
+}
+
+img[src*="/images/logo.php?logo=skin_logo_square&size=normal"] {
+  width: 32px !important;
+  height: auto !important;
+  border-radius: 15px !important;
+  padding-left: 64px !important;
+  padding-top: 64px !important;
+  margin-left: 4px !important;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWRaAl0NJaS4legzE8lqpu27kXICo25cXeafXzDOfxnw&s=10") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-sizing: border-box !important;
+}
+
+/* === Subject colours === */
+
+/* Humanities */
+.group6927:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R10HU2"]) {
+  background-color: var(--hums) !important;
+      
+}
+
+.group6927 .fc-list-event-dot {
+  border-color: var(--hums) !important;
+}
+
+/* Maths */
+.group6939:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R10MAA3"]) {
+  background-color: var(--maths) !important;
+}
+
+.group6939 .fc-list-event-dot {
+  border-color: var(--maths) !important;
+}
+
+/* English */
+.group6905:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R10EN6"]) {
+  background-color: var(--english) !important;
+}
+
+.group6905 .fc-list-event-dot {
+  border-color: var(--english) !important;
+}
+
+/* French */
+.group6911:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R10FR1"]) {
+  background-color: var(--french) !important;
+  color: var(--text);
+}
+
+.group6911 .fc-list-event-dot {
+  border-color: var(--french) !important;
+  color: var(--text);
+}
+
+a[href="/homepage/code/R10FR1"] {
+  color: var(--text) !important;
+}
+
+/* Science */
+.group6966:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R10SC9"]) {
+  background-color: var(--science) !important;
+}
+
+.group6966 .fc-list-event-dot {
+  border-color: var(--science) !important;
+}
+
+/* Applied Computing */
+.group7453:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R11ITC1"]) {
+  background-color: var(--appliedcomputing) !important;
+}
+
+.group7453 .fc-list-event-dot {
+  border-color: var(--appliedcomputing) !important;
+}
+
+/* PE / Sport */
+.group6923:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R10HP9"]) {
+  background-color: var(--sport) !important;
+}
+
+.group6923 .fc-list-event-dot {
+  border-color: var(--sport) !important;
+}
+
+/* Wellbeing / Mentor */
+.group6991:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R10WBA10"]) {
+  background-color: var(--wellbeing) !important;
+}
+
+.group6991 .fc-list-event-dot {
+  border-color: var(--wellbeing) !important;
+}
+
+.group6974:not(.fc-list-event),
+div.timetable-subject:has(a[href*="R10MG10"]) {
+  background-color: var(--wellbeing) !important;
+}
+
+.group6974 .fc-list-event-dot {
+  border-color: var(--wellbeing) !important;
+}
+
+a[href="/homepage/code/R10MG10"],
+a[href="/homepage/code/R10WBA10"] {
+  color: var(--text) !important;
+}
+
+/* === Class logos === */
+a[href="/homepage/6905"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfTekxAmy27z7Pjk6Nd8r4qnittbHXDw0jVMCv6sx64g&s=10') !important;
+}
+
+a[href="/homepage/6911"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVprO5WnpwaF6qDG6zYuyrWgLgrH_KeilTBxxAi95z-w&s=10') !important;
+}
+
+a[href="/homepage/6923"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-wYayLFKc8A1NhsR3c81Vti9Wq_82OFY3Ltv70tzkQA&s') !important;
+}
+
+a[href="/homepage/6927"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkOQkOOZhHzyQ7zz7AenMByaIrcqd8v6T1RULkMa0zFA&s=10') !important;
+}
+
+a[href="/homepage/6939"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNYGrZfOcWPAVQY6WmTA0d19zZ5DFcKpnw77PElgrFFA&s=10') !important;
+}
+
+a[href="/homepage/6974"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj6sBqSyb27Nl1LaeS-pDNk9jYVKb3KtArMKiLlTSejQ&s=10') !important;
+}
+
+a[href="/homepage/6966"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjN6ehAAEwPaDazitduR7rGn6y5qSm4Eiz-Ozm17S-mQ&s=10') !important;
+}
+
+a[href="/homepage/6991"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTdLwAf8xHtYuAMfYUxtXVSu1NRaWBsNptOkhlPLdaxg&s=10') !important;
+}
+
+a[href="/homepage/7453"] .card-class-image {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFrqvHxi47JJymAvp2ze1CRwHPPgN5Fc4UF_lLA5CF1Q&s=10') !important;
+}
+
+a[href^="/homepage/"] .card-class-image {
+  background-color: transparent !important;
+  border-bottom: none !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
